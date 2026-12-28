@@ -1,0 +1,5 @@
+12/22/2026: Started writing the spec, split down what each version and iteration should look like, wrote the conditions for 1a, made design choices about tolerance.
+12/23/2026: finish writing spec with brief descriptions from 1b to mark 3, switched to teensy 4.1 from 4.0 due to a lack of pins in the 4.0, created circuit diagram on circuit editor, parts to be ordered tomorrow
+12/24/2026: confirmed list for mark 1 (check parts files), ordered parts, arriving on dec 27
+12/25/2026: code blocking
+12/26/26: parts came in today, started the prototyping and code, finished a keyboard with all 12 keys, works intermittently (doesn't read the last pin reliably yet, I think its an issue with the connection from the pins with the breadboard), I'm going against what i initially wrote for one a but its alright, tomorrow Ill write the code to assign each of these to a note and add an octave button maybe. 
